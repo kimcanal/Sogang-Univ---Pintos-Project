@@ -1,6 +1,6 @@
-# Sogang-Univ---Pintos-Project
+# Pintos-Project for Operating System(CSE4070) in Sogang Univ
 
-My Pintos Project 
+Pintos Project 
 
 서강대학교 운영체제(CSE4070) 과목의 프로젝트 - 제가 제출한 프로젝트 제출물들입니다.
 
