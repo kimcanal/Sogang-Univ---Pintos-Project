@@ -1,4 +1,4 @@
-# 🖥️ Pintos Project - Sogang Univ. CSE4070
+# 🖥️ Pintos Project for CSE4070(Operating System) - Sogang Univ
 
 ![Language](https://img.shields.io/badge/language-C-blue) ![Course](https://img.shields.io/badge/Course-Operating%20System-green) ![School](https://img.shields.io/badge/School-Sogang%20Univ-red)
 
