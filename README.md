@@ -24,10 +24,10 @@
 
 | 순서  |      프로젝트명      | 설명                                                          | 비고                         |
 | :---: | :------------------: | :------------------------------------------------------------ | :--------------------------- |
-| **1** | **User Program (1)** | Argument passing, Syscall 등 가장 기본적인 기능 구현          | 💯 아마 만점                  |
-| **2** | **User Program (2)** | File System, Synchronization 등 (1)에서 다루지 않은 기능 추가 | 📉 조금 감점 (multi-oom 관련) |
-| **3** |     **Threads**      | Pintos 공식 문서상의 첫 번째 프로젝트                         |                              |
-| **4** |  **Virtual Memory**  | 가상 메모리 구현                                              | 💔 반타작 (학점 하락의 주범)  |
+| **1** | **User Program (1)** | Argument passing, Syscall 등 가장 기본적인 기능 구현          | 100/100
+| **2** | **User Program (2)** | File System, Synchronization 등 (1)에서 다루지 않은 기능 추가 | 90/100 (multi-oom 관련) |
+| **3** |     **Threads**      | Pintos 공식 문서상의 첫 번째 프로젝트                         |     90/100                         |
+| **4** |  **Virtual Memory**  | 가상 메모리 구현                                              | 60/100  |
 
 ### 📊 체감 난이도
 > **Threads (3) << User Prog (2) <<<< User Prog (1) <<<<<< Virtual Memory (4)**
@@ -42,6 +42,5 @@
 - `src/`: 소스 코드
 - `보고서`: 구현 내용 및 상세 설명
 
-제 기억이 맞다면, Virtual Memory를 제외한 3개의 프로젝트는 거의 만점을 받았습니다.
-g
+
 보고서에 구현 상세 내용이 기술되어 있으니 참고하시기 바랍니다. :D
