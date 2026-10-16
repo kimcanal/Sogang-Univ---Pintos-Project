@@ -18,6 +18,19 @@
 
 ---
 
+## 기술 스택
+
+| 구분 | 기술 |
+| ---- | ---- |
+| Language | C, x86 Assembly (`.S`) |
+| Base | Stanford Pintos (교육용 x86 OS 커널) |
+| Build | GNU Make, GCC |
+| Emulator | QEMU / Bochs (x86) |
+| Test | Pintos 제공 `make check` 테스트 스위트 (Perl 스크립트) |
+| 주요 구현 | Argument passing, System call, Synchronization, Virtual Memory |
+
+---
+
 ## 📂 프로젝트 구성
 
 본 과목에서는 실제 Pintos 문서의 순서와는 **다른 순서**로 프로젝트를 진행합니다.
